@@ -1,0 +1,9 @@
+opencv-python
+numpy
+sounddevice
+scipy
+pyaudio
+pyautogui
+pyside6
+requests
+rich
