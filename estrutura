@@ -1,0 +1,21 @@
+dwight/
+│
+├── core/
+│   ├── brain.py
+│   ├── memory.py
+│
+├── voice/
+│   ├── listener.py
+│   ├── tts.py
+│
+├── vision/
+│   ├── camera.py
+│   ├── detector.py
+│
+├── actions/
+│   ├── system.py
+│
+├── ui/
+│   ├── interface.py
+│
+├── main.py
